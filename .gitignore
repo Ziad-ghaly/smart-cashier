@@ -1,0 +1,4 @@
+*.pt
+*.task
+__pycache__/
+receipts/
